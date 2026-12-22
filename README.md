@@ -1,10 +1,10 @@
-# asd-ergasia - e-shop.gr επανασχεδιασμός
+# asd-ergasia - e-shop.gr Redesign
 
-Αρχικός ιστότοπος:
+Original archive reference:
 https://web.archive.org/web/20100203101731/http://www.e-shop.gr/?
 
-Εγκατάσταση περιβάλλοντος:
--Δημιουργία περιβάλλοντος python: python3 -m vnv .venv
--Ενεργοποίηση σε Linux: source .venv/bin/activate
--Εγκατάσταση εξαρτήσεων: pip install -r requirements.txt
+## Environment setup:
+- Create Python virtual environment: `python3 -m venv .venv`
+- Activate on Linux: `source .venv/bin/activate`
+- Install dependencies: `pip install -r requirements.txt`
 
